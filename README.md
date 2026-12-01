@@ -1,4 +1,4 @@
-                                        # Hi, I'm Wissal Mezghiche 
+   # Hi, I'm Wissal Mezghiche 
 
 ### AI & Data Science Engineer | Machine Learning | Data Engineering
 
@@ -17,7 +17,5 @@ AI & Data Science Engineer passionate about building intelligent, data-driven so
 - **Backend:** FastAPI, Flask, React
 - **Databases:** PostgreSQL, MySQL, MongoDB
 - **Tools:** Git, GitHub, Docker, Linux
-
-📌 **Currently:** Building projects in AI, Machine Learning, and Data Engineering.
 
 *"Turning data into intelligent solutions."* 
