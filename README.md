@@ -18,4 +18,4 @@ AI & Data Science Engineer passionate about building intelligent, data-driven so
 - **Databases:** PostgreSQL, MySQL, MongoDB
 - **Tools:** Git, GitHub, Docker, Linux
 
-*"Turning data into intelligent solutions."* 
+*"Turning data into intelligent solutions"* 
